@@ -1,1 +1,1 @@
-Welcome to the JUS wiki!
+Jump Ultimate Starts 모작을 목표로 2D 횡스크롤 액션 난투 게임 엔진 및 프레임워크 구현
