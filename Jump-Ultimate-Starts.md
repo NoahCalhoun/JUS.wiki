@@ -1,0 +1,1 @@
+Jump Ultimate Stars 모작을 목표로 횡스크롤 2D 액션 난투 엔진 및 프레임워크 제작
