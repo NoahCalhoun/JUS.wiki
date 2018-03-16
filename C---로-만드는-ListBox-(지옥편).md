@@ -1,0 +1,1 @@
+기본 사용법 : http://soen.kr/lecture/win32api/lec7/lec7-4-1.htm
