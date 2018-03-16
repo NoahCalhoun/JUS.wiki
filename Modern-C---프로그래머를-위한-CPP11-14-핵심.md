@@ -1,0 +1,1 @@
+https://www.slideshare.net/jacking/modern-c-cpp11-14
